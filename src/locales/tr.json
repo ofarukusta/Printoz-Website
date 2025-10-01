@@ -1,0 +1,67 @@
+{
+  "header": {
+    "title": "Printoz",
+    "subtitle": "3D Baskı Çözümleri",
+    "nav": {
+      "home": "Ana Sayfa",
+      "products": "Ürünler",
+      "about": "Hakkımızda",
+      "contact": "İletişim",
+      "store": "Mağaza"
+    }
+  },
+  "hero": {
+    "title": "3D Baskı ile Hayalini Gerçeğe Dönüştür",
+    "subtitle": "Yüksek kaliteli 3D baskı hizmetleri ile projelerinizi hayata geçirin",
+    "cta": "Ürünleri Keşfet"
+  },
+  "products": {
+    "title": "Ürünlerimiz",
+    "subtitle": "En kaliteli 3D baskı çözümleri",
+    "viewDetails": "Detayları Gör",
+    "addToCart": "Şimdi Al"
+  },
+  "footer": {
+    "description": "3D baskı teknolojisi ile hayallerinizi gerçeğe dönüştürüyoruz",
+    "quickLinks": "Hızlı Linkler",
+    "contact": "İletişim",
+    "followUs": "Bizi Takip Edin",
+    "rights": "Tüm hakları saklıdır"
+  },
+  "language": {
+    "tr": "Türkçe",
+    "en": "English"
+  },
+  "about": {
+    "title": "Hakkımızda",
+    "description": "Printöz olarak, 3D baskı teknolojisinin sınırlarını zorlayarak benzersiz ve kaliteli ürünler tasarlıyoruz. Her bir ürünümüz özenle tasarlanmış ve yüksek kaliteli malzemelerle üretilmiştir. Hayal gücünüzü gerçeğe dönüştürüyoruz."
+  },
+  "features": {
+    "quality": {
+      "title": "Yüksek Kalite",
+      "description": "En iyi malzemelerle üretilmiş dayanıklı ürünler"
+    },
+    "design": {
+      "title": "Özgün Tasarım",
+      "description": "Detaylı ve benzersiz 3D tasarımlar"
+    },
+    "delivery": {
+      "title": "Hızlı Teslimat",
+      "description": "Shopify güvencesi ile aldığınız ürünler özenle paketlenir ve gönderilir"
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Sorularınız için bizimle iletişime geçin",
+    "email": {
+      "title": "E-posta",
+      "address": "info@printoz.com",
+      "button": "E-posta Gönder"
+    },
+    "store": {
+      "title": "Mağaza",
+      "description": "Ürünlerimizi inceleyin",
+      "button": "Mağazaya Git"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "header": {
+    "title": "Printoz",
+    "subtitle": "3D Printing Solutions",
+    "nav": {
+      "home": "Home",
+      "products": "Products",
+      "about": "About",
+      "contact": "Contact",
+      "store": "Store"
+    }
+  },
+  "hero": {
+    "title": "Transform Your Dreams into Reality with 3D Printing",
+    "subtitle": "Bring your projects to life with high-quality 3D printing services",
+    "cta": "Explore Products"
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "The highest quality 3D printing solutions",
+    "viewDetails": "View Details",
+    "addToCart": "Buy Now"
+  },
+  "footer": {
+    "description": "We transform your dreams into reality with 3D printing technology",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved"
+  },
+  "language": {
+    "tr": "Türkçe",
+    "en": "English"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "At Printoz, we push the boundaries of 3D printing technology to design unique and quality products. Each of our products is carefully designed and manufactured with high-quality materials. We transform your imagination into reality."
+  },
+  "features": {
+    "quality": {
+      "title": "High Quality",
+      "description": "Durable products made with the best materials"
+    },
+    "design": {
+      "title": "Original Design",
+      "description": "Detailed and unique 3D designs"
+    },
+    "delivery": {
+      "title": "Fast Delivery",
+      "description": "Products purchased with Shopify guarantee are carefully packaged and shipped"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in touch with us for your questions",
+    "email": {
+      "title": "Email",
+      "address": "info@printoz.com",
+      "button": "Send Email"
+    },
+    "store": {
+      "title": "Store",
+      "description": "Browse our products",
+      "button": "Visit Store"
+    }
+  }
+}
